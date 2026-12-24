@@ -8,25 +8,32 @@ A console booking program for one coach with 10 rows of 4 seats (A B | C D).
 | --- | --- |
 | `BusReservation.java` | The whole program (menu, seat map, allocation, cancellation, reports, file save and reload) |
 | `BusReservationTest.java` | 24 JUnit 4 tests for allocation, cancellation, reports and file logic |
-| `Experiment.java` | Small experiment used in the report to compare the project's group rule with first-fit |
+| `Experiment.java` | Small experiment comparing the program's allocation with simple first-fit |
 | `bookings.txt` | Created by the program. It holds all bookings and is loaded again at the next start |
 
 ## Requirements
 
 * JDK 11 or newer (`javac` and `java` on the PATH).
-* For the tests only: `junit-4.13.2.jar` and `hamcrest-core-1.3.jar` in the project folder
-  (both are on Maven Central).
+* For the tests only, download these into the project folder:
+  * [junit-4.13.2.jar](https://repo1.maven.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar)
+  * [hamcrest-core-1.3.jar](https://repo1.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar)
+
+## Get the code
+
+```
+git clone https://github.com/Sohail-Abbas-07/Intercity-Coach.git
+cd Intercity-Coach
+```
 
 ## Compile and run the program
 
-Windows PowerShell or Command Prompt, inside the project folder:
+Windows, Linux or macOS, inside the project folder:
 
 ```
 javac BusReservation.java
 java BusReservation
 ```
 
-Linux or macOS: the same two commands work.
 In VS Code you can also press Run on `BusReservation.java` (Code Runner or the Java extension).
 Run the program from the project folder so `bookings.txt` is found and saved there.
 
@@ -40,12 +47,12 @@ java -cp ".;junit-4.13.2.jar;hamcrest-core-1.3.jar" org.junit.runner.JUnitCore B
 ```
 
 Linux or macOS: use `:` instead of `;` in the class path.
-Expected result: `OK (24 tests)`.
+Expected result: `OK (24 tests)`. The warnings about skipped lines are expected, because one test loads a damaged file on purpose.
 
 ## Run the experiment
 
 ```
-javac Experiment.java
+javac BusReservation.java Experiment.java
 java Experiment
 ```
 
@@ -60,7 +67,7 @@ Type the number of a menu item and press Enter.
 | 3 | Book one seat automatically: Window, Aisle, Front, Same-gender neighbour or No preference |
 | 4 | Group booking of 2 to 6 people (one booking ID for the whole group) |
 | 5 | Cancel a booking by its booking ID (the whole booking is freed) |
-| 6 | Reports: occupancy, ticket revenue, cancellation fees, isolated free seats |
+| 6 | Reports: occupancy, ticket revenue, cancellation fees, total revenue, isolated free seats |
 | 7 | Passenger list sorted by seat number |
 | 8 | Save all bookings to `bookings.txt` |
 | 9 | Reload all bookings from `bookings.txt` |
