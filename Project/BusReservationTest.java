@@ -14,6 +14,7 @@ import org.junit.Test;
  * Every test starts from an empty bus (resetBus), so the tests do not depend on each other.
  * Seat numbers in the comments use the bus labels, for example 1A = row 0, column 0.
  */
+
 public class BusReservationTest {
     private static final String TEST_FILE = "test_bookings.txt";
 
