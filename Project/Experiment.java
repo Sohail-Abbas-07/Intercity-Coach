@@ -8,6 +8,7 @@ import java.util.Random;
  * Each trial starts with an empty bus and stops at the first request that cannot be served
  * because fewer seats are free than people asking.
  */
+
 public class Experiment {
     static final int TRIALS = 2000;
     static final int[] SIZES = { 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 6, 6 }; // six of the 21 entries are single passengers
