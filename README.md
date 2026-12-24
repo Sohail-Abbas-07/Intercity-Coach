@@ -42,7 +42,7 @@ java -cp ".;junit-4.13.2.jar;hamcrest-core-1.3.jar" org.junit.runner.JUnitCore B
 Linux or macOS: use `:` instead of `;` in the class path.
 Expected result: `OK (24 tests)`.
 
-## Run the experiment (optional)
+## Run the experiment
 
 ```
 javac Experiment.java
