@@ -13,6 +13,7 @@ import java.util.Scanner;
  * Storage: seatMap[row][col] = booking ID (0 = free); names/genders/prefs hold the passenger of that seat.
  * Pricing: Rs 1500, +500 front rows, +200 window.   Cancellation: 80% refund, company keeps 20%.
  */
+
 public class BusReservation {
     static final int ROWS = 10, COLS = 4;
     static final String FILE_NAME = "bookings.txt";
