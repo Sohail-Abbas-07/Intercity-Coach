@@ -7,4 +7,4 @@ SEAT,3,2,0,Eman,F,Group of 6
 SEAT,3,2,1,Fatima,F,Group of 6
 SEAT,3,2,2,Alina,F,Group of 6
 SEAT,3,2,3,Zobia,F,Group of 6
-SEAT,4,8,0,Sail khan,M,Seat chosen
+SEAT,4,8,0,Sail,M,Seat chosen
